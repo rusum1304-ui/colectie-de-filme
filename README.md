@@ -23,3 +23,8 @@ Interfata grafica este proiectata pe baza unui model ergonomic si intuitiv, fiin
 
 3. **Panoul de control si actiuni (Jos):**
    * Butoane mari pozitionate simetric pentru operatiunile de baza: `Adauga film`, `Salveaza modificari`, `Sterge` si `Curata campuri`.
+
+### Caracteristici tehnice:
+* Interfata grafica construita nativ
+* Filtrare dinamica dupa gen cinematografic
+* Stocare persistenta in fisiere structurate
