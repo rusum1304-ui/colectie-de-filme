@@ -20,3 +20,6 @@ Colectie de Filme este o aplicatie desktop conceputa pentru catalogarea, gestion
 * Sistem de evaluare: Evaluarea productiilor prin acordarea de note si introducerea de comentarii sau recenzii text extinse
 * Filtrare si sortare: Filtrarea rapida a filmelor dupa gen sau regizor si sortarea catalogului in functie de anul lansarii sau nota primita
 * Persistenta datelor: Salvarea automata a intregii colectii local, asigurand accesul la date la fiecare repornire a aplicatiei
+
+## Modul suplimentar
+* Integrarea filtrului dinamic in interfata pentru sortarea rapida a filmelor dupa gen.
